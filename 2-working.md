@@ -22,8 +22,10 @@
       .  libdevuansdk v1.0 loaded
       .  devuan blend leaded
     livesdk@r3  % 
-
+ 
+    build_iso_dist
 
 ***
 
+enter password etc. to continue
 
