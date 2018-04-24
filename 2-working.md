@@ -36,3 +36,10 @@ Once finished after like 30+ minutes, you will be able to find the .ISO in the *
 
 enter password etc. to continue
 
+possibly
+
+cd   tmp/devuan-amd64-build/
+
+    iso_xorriso_build   
+
+to build new ISO
