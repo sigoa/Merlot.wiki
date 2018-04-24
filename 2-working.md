@@ -6,4 +6,4 @@ _zsh -f -c 'source sdk'_
 
 ; build_iso_dist
 
-is breaking of course
+is breaking of course, the whole doc is a sick joke, as always, of course.
