@@ -1,8 +1,10 @@
 [wiki](https://github.com/sigoa/Merlot/wiki) --- [Merlot](https://sigoa.github.io/Merlot/)
+
 ***
 
 to build your own Linux distro
 ==============================
+
 please clone the git repository by typing in a bash shell:
 
 ```
