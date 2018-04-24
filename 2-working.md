@@ -36,7 +36,7 @@ Once finished after like 30+ minutes, you will be able to find the .ISO below **
 
 enter password etc. to continue
 
-possibly
+if ISO does not build due to space error or something , 
 
 cd   tmp/devuan-amd64-build/
 
