@@ -1,6 +1,6 @@
-you will have a  lot of breakage. if all is green, ure very lucky (might happen)
+_you might have a  lot of breakage. if all is green, ure very lucky (might happen)_
 
-#1 deboostrap may work under /h  but not across fs
+_deboostrap may work under /  but not across drives ! (say booted from USB then not poss to build ISO on had partition)_
 
 so  do last 2 steps in a spacious copy on hd
 
