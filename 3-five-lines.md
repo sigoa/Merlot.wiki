@@ -10,4 +10,4 @@ load devuan amd64 heads
 build_iso_dist
 
 
-##  will build your ISO !
+##  will build your ISO ; but the prompt will not actually boot then    :-( 
