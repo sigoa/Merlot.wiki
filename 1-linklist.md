@@ -1,4 +1,4 @@
-[Merlot](https://sigoa.github.io/build-system/)
+[Merlot](https://sigoa.github.io/Merlot/)
 
 [https://heads.dyne.org/](https://heads.dyne.org/)
 
