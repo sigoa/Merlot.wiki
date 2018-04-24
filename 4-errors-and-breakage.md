@@ -1,4 +1,4 @@
-you will have a  lot of breakage.
+you will have a  lot of breakage. if all is green, ure very lucky (might happen)
 
 #1 deboostrap may work under /h  but not across fs
 
