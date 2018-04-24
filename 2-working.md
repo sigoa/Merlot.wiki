@@ -16,13 +16,14 @@
 
      (*) live-sdk loaded
 
-    livesdk@r3  % load devuan amd64 
+    livesdk@r3  % load devuan amd64 heads 
 
-     [D] load devuan amd64
-
-      .  no blend specified
-
+      [D] load devuan amd64 heads
       .  libdevuansdk v1.0 loaded
-
+      .  devuan blend leaded
     livesdk@r3  % 
+
+
+***
+
 
