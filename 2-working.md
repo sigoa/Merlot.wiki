@@ -1,5 +1,4 @@
-about 4 Gigabyte space required to build your Linux ISO image.
-
+about 5+ Gigabyte space required to build your Linux ISO image.
 
 edit   ....../build-system/config  to your liking then build an .ISO image.
 
