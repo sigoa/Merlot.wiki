@@ -5,3 +5,10 @@
 [https://git.devuan.org/sdk/live-sdk](https://git.devuan.org/sdk/live-sdk)
 
 [https://github.com/dyne/libdevuansdk](https://github.com/dyne/libdevuansdk)
+
+[issues](https://github.com/headslive/bugtracker/issues)
+
+
+
+
+
