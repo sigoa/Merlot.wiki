@@ -1,3 +1,5 @@
+edit   ....../build-system/config  to your liking then build an .ISO image below
+
 ### do not type $ or r3%  et cetera, this is how it should look in the zsh :
 
     ....../build-system/live-sdk
