@@ -1,7 +1,9 @@
 about 4 Gigabyte space required to build your Linux ISO image.
 
 
-edit   ....../build-system/config  to your liking then build an .ISO image below
+edit   ....../build-system/config  to your liking then build an .ISO image.
+
+Once finished after like 15 minutes, you will be able to find the .ISO in the **/dist/** directory in live-sdk's root-dir.
 
 ### do not type $ or r3%  et cetera, this is how it should look in the zsh :
 
