@@ -1,9 +1,30 @@
-in proper dir
+`
 
-_zsh -f -c 'source sdk'_
+....../build-system/live-sdk
 
-; load devuan amd64
+$ zsh -f
 
-; build_iso_dist
+r3% source sdk 
 
-is breaking of course, the whole doc is a sick joke, as always, of course.
+ [D] Zuper 0.4 initialized
+
+ [D] 21 global variables registered
+
+ [D] 11 global arrays registered
+
+ [D] 10 global maps registered
+
+ (*) live-sdk loaded
+
+livesdk@r3  % load devuan amd64 
+
+ [D] load devuan amd64
+
+  .  no blend specified
+
+  .  libdevuansdk v1.0 loaded
+
+livesdk@r3  % 
+
+
+`
