@@ -18,6 +18,6 @@ so  do last 2 steps in a spacious copy on hd
 
  blend_postinst
 
-# iso_squash_strap  # do later where there is 8 GB space
+`# iso_squash_strap  # do later where there is 8 GB space`
 
-# iso_xorriso_build # do later on large hd
+`# iso_xorriso_build # do later on large hd`
