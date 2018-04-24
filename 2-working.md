@@ -1,30 +1,26 @@
-`
+    ....../build-system/live-sdk
 
-....../build-system/live-sdk
+    $ zsh -f
 
-$ zsh -f
+    r3% source sdk 
 
-r3% source sdk 
+     [D] Zuper 0.4 initialized
 
- [D] Zuper 0.4 initialized
+     [D] 21 global variables registered
 
- [D] 21 global variables registered
+     [D] 11 global arrays registered
 
- [D] 11 global arrays registered
+     [D] 10 global maps registered
 
- [D] 10 global maps registered
+     (*) live-sdk loaded
 
- (*) live-sdk loaded
+    livesdk@r3  % load devuan amd64 
 
-livesdk@r3  % load devuan amd64 
+     [D] load devuan amd64
 
- [D] load devuan amd64
+      .  no blend specified
 
-  .  no blend specified
+      .  libdevuansdk v1.0 loaded
 
-  .  libdevuansdk v1.0 loaded
+    livesdk@r3  % 
 
-livesdk@r3  % 
-
-
-`
