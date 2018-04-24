@@ -12,7 +12,7 @@ _deboostrap may work under /  but not across drives ! (say booted from USB then 
 
  iso_setup_isolinux
 
- iso_write_isolinux_cfg  ok
+ iso_write_isolinux_cfg  
 
  blend_postinst
 
