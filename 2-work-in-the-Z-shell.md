@@ -4,7 +4,7 @@ Edit   ....../build-system/**config**  to your liking then produce an .ISO image
 
 Once finished after like 30+ minutes, you will be able to find the .ISO below **..../live-sdk/dist/** directory.
 
-do not type **$** or **r3%**  et cetera, this is how it should look in the zsh :
+Do not type **$** or **r3%**  et cetera - here is how it should look in the zsh Konsole :
 
     ....../build-system/live-sdk
 
