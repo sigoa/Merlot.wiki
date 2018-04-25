@@ -16,6 +16,9 @@ _deboostrap may work under /  but not across drives ! (say booted from USB then 
 
  blend_postinst
 
+### at this stage og the 9 step sequence you can edit files, such as ..../build-system/live-sdk/tmp/devuan-amd64-build/bootstrap/usr/local/lib/heads/heads-welcome  ,  which is the yad script which shows up first, e.g.  change resolution to 320 x 240 
+
+
 `# iso_squash_strap  # do later where there is 8 GB space`
 
 `# iso_xorriso_build # do later on large hd`
