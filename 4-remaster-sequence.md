@@ -10,7 +10,7 @@ build_kernel_amd64
 
 iso_setup_isolinux
 
-# this business involves downloading 1+ Gigabyte via git
+**_this business involves downloading 1+ Gigabyte via git_**
 
 iso_write_isolinux_cfg
 
