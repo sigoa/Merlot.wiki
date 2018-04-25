@@ -18,4 +18,4 @@ then
 
 modify the file "config" (e.g. update version the number) 
 
-then see [live-sdk documentation](https://git.devuan.org/sdk/live-sdk) then see [zsh log](https://github.com/sigoa/Merlot/wiki/2-work-n-the-Z-shell)
+then see [live-sdk documentation](https://git.devuan.org/sdk/live-sdk) then see [zsh log](https://github.com/sigoa/Merlot/wiki/2-work-in-the-Z-shell)
