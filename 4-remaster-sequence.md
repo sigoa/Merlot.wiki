@@ -18,7 +18,7 @@ blend_postinst
 
 possibly do the last 2 steps in a different partition:
 
-    # iso_squash_strap 
+iso_squash_strap 
 
-    # iso_xorriso_build 
+iso_xorriso_build 
 
