@@ -1,4 +1,4 @@
-## produce your ISO in 9 easy  z-shell calls :
+**produce your ISO in 9 easy  z-shell calls :**
 
 bootstrap_complete_base
 
