@@ -1,0 +1,24 @@
+## produce your ISO in 9 easy  z-shell calls :
+
+bootstrap_complete_base
+
+blend_preinst
+
+iso_prepare_strap
+
+build_kernel_amd64
+
+iso_setup_isolinux
+
+iso_write_isolinux_cfg
+
+blend_postinst
+
+**at this stage og the 9 step sequence you can edit files, such as** _..../build-system/live-sdk/tmp/devuan-amd64-build/bootstrap/usr/local/lib/heads/heads-welcome_ **, which is the yad script which shows up first, e.g. change resolution to 320 x 240**
+
+possibly do the last 2 steps in a different partition:
+
+    # iso_squash_strap 
+
+    # iso_xorriso_build 
+
