@@ -3,6 +3,4 @@
 ***
 * [links](https://github.com/sigoa/Merlot/wiki/1-linklist)
 
-* _mods_
-
-* _to do_
+* Merlot works like a charm !
