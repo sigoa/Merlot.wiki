@@ -11,6 +11,9 @@ please clone the git repository by typing in a bash shell:
 git clone https://github.com/headslive/build-system.git --recursive
 ```
 
+sudo apt install zsh xorriso squashfs-tools live-boot syslinux-common
+
+
 then
 ----
 
