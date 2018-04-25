@@ -14,7 +14,7 @@ iso_write_isolinux_cfg
 
 blend_postinst
 
-**at this stage of the 9 step sequence you can edit files, such as** _..../build-system/live-sdk/tmp/devuan-amd64-build/bootstrap/usr/local/lib/heads/heads-welcome_ **, which is the yad script which shows up first, e.g. change resolution to 320 x 240**
+**at this stage of the 9 step sequence you can edit files, such as** _..../build-system/live-sdk/tmp/devuan-amd64-build/bootstrap/usr/local/lib/heads/heads-welcome_ **, which is the yad script which shows up first, e.g. have a different root & user password autoset, set up multiple screens with XRANDR etc.**
 
 _possibly do the last 2 steps in a different partition for space reasons:_
 
