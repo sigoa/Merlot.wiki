@@ -10,6 +10,8 @@ build_kernel_amd64
 
 iso_setup_isolinux
 
+# this business involves downloading 1+ Gigabyte via git
+
 iso_write_isolinux_cfg
 
 blend_postinst
