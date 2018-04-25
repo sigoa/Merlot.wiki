@@ -1,6 +1,6 @@
 [Merlot](https://sigoa.github.io/Merlot/)
 
-[linuxtracker](http://linuxtracker.org/index.php?page=torrent-details&id=d797a67641c80ec5f5cb3e1be1ed8536b6f48298)
+[linuxtracker](http://linuxtracker.org/index.php?page=torrent-details&id=d797a67641c80ec5f5cb3e1be1ed8536b6f48298)   **---**   ["Heads" on LT](http://linuxtracker.org/index.php?page=torrents&search=&category=2200&active=0)
 
 [https://heads.dyne.org/](https://heads.dyne.org/)
 
