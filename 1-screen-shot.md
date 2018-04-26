@@ -1,1 +1,1 @@
-![screen shot LXDE and KDE mix](a)
+![screen shot LXDE and KDE mix](https://github.com/sigoa/Merlot/blob/master/_modifications/ssMerlot_v4_1s.png)
