@@ -2,6 +2,7 @@
 
 to build your own Linux distro
 ==============================
+An openbox with random LXDE and KDE parts.
 
 please clone the git repository by typing in a bash shell:
 
