@@ -6,7 +6,7 @@ blend_preinst
 
 iso_prepare_strap
 
-build_kernel_amd64
+build_kernel_amd64  # 1 Gigabyte git clone
 
 iso_setup_isolinux
 
