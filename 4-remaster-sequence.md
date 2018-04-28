@@ -6,11 +6,10 @@ blend_preinst
 
 iso_prepare_strap
 
-build_kernel_amd64  # 1 Gigabyte git clone , su
+build_kernel_amd64  # 1 Gigabyte git clone , su , **_this business involves downloading 1+ Gigabyte via git_**
 
 iso_setup_isolinux
 
-**_this business involves downloading 1+ Gigabyte via git_**
 
 iso_write_isolinux_cfg
 
