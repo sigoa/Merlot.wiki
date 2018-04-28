@@ -33,12 +33,10 @@ Do not type **$** or **r3%**  et cetera - here is how it should look in the zsh 
 
 ***
 
-enter password etc. to continue
+enter password etc. to continue. if ISO does not build due to space error or something , 
 
-if ISO does not build due to space error or something , 
-
-cd   tmp/devuan-amd64-build/
+    cd   tmp/devuan-amd64-build/
 
     iso_xorriso_build   
 
-to build new ISO
+to build new ISO. Instead of doing a complete ISO, do smaller steps which are documented [here](https://github.com/sigoa/Merlot/wiki/4-remaster-sequence)
