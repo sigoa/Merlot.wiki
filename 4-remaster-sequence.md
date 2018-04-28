@@ -1,6 +1,6 @@
 **produce your ISO in 9 easy  z-shell calls :**
 
-bootstrap_complete_base
+bootstrap_complete_base   # sudo
 
 blend_preinst
 
