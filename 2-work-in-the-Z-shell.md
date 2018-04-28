@@ -39,4 +39,4 @@ enter password etc. to continue. if ISO does not build due to space error or som
 
     iso_xorriso_build   
 
-to build new ISO. Instead of doing a complete ISO, do smaller steps which are documented [here](https://github.com/sigoa/Merlot/wiki/4-remaster-sequence)
+to build new ISO. Instead of doing a complete ISO, you csn also do smaller steps which are documented [here](https://github.com/sigoa/Merlot/wiki/4-remaster-sequence) , which makes sense in order to trace errors.
