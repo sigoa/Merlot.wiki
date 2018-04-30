@@ -6,7 +6,7 @@ Once finished after like 30+ minutes, you will be able to find the .ISO below **
 
 Do not type **$** or **r3%**  et cetera - here is how it should look in the zsh Konsole :
 
-    ....../build-system/live-sdk
+    cd     ....../build-system/live-sdk
 
     $ zsh -f
 
