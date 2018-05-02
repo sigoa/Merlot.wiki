@@ -40,3 +40,9 @@ enter password etc. to continue. if ISO does not build due to space error or som
     iso_xorriso_build   
 
 to build new ISO. Instead of doing a complete ISO, you can also do 9 smaller steps which are documented [here](https://github.com/sigoa/Merlot/wiki/4-remaster-sequence) , which makes sense in order to trace errors.
+
+When you boot up and run heads / Merlot, as luther start pulseaudio with
+
+pulseaudio -D
+
+Then you'll get sound in Tor Browser.
