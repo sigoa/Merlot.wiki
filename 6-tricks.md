@@ -8,9 +8,7 @@ As _luther_ start pulseaudio with
 
 **pulseaudio -D**  
 
-Then you'll get sound in Tor Browser.
-
-For other applications, like lxmusic, or mpv you don't have to start pulse.
+Then you'll get sound in Tor Browser. For other applications, like lxmusic, or mpv you don't have to start pulse.
 
 
 
